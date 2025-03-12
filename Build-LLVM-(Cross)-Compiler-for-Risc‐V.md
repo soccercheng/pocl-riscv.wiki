@@ -20,7 +20,7 @@ The directory structure of LLVM looks like the following
 ./llvm
     ├── build_20.x_cross.riscv_RelWithDebInfo
     ├── build_20.x_riscv_RelWithDebInfo
-    ├── llvm-project
+    └── llvm-project
 ```
 # Build LLVM Cross Compiler for Risc-V
 ```
