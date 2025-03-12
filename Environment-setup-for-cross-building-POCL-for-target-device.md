@@ -6,8 +6,9 @@
 SCRIPT="${BASH_SOURCE[0]}"
 SCRIPT=$(realpath -q "${SCRIPT}")
 
-export LLVM_CROSS_HOME=/usr/local/llvm_20.x_cross.riscv_RelWithDebInfo
-export LLVM_NATIVE_HOME=/usr/local/llvm_20.x_riscv_RelWithDebInfo
+LLVM_VERSION=20.x
+export LLVM_CROSS_HOME=/usr/local/llvm_${LLVM_VERSION}_cross.riscv_RelWithDebInfo
+export LLVM_NATIVE_HOME=/usr/local/llvm_${LLVM_VERSION}_riscv_RelWithDebInfo
 
 # Absolute path this script is in, thus /home/user/bin
 export TOOLS_BASE_DIR=$(dirname "$SCRIPT")
