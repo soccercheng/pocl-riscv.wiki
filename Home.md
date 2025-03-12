@@ -1,1 +1,12 @@
-Welcome to the pocl-riscv wiki!
+# Project Directory Structure
+```
+${PRJ_BASE_DIR}
+    ├── itri-tools  ${TOOLS_BASE_DIR}
+          ├── envsetup_pocl_build.sh
+          └── envsetup_pocl_run.sh
+    ├── llvm
+          ├── build_20.x_cross.riscv_RelWithDebInfo
+          ├── build_20.x_riscv_RelWithDebInfo
+          └── llvm-project  ${LLVM_SRC}
+    └── pocl-riscv  ${POCL_SRC}
+```
