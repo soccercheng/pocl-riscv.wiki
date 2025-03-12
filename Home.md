@@ -11,5 +11,5 @@ ${PRJ_BASE_DIR}
     ├── pocl
           ├── pocl-riscv  ${POCL_SRC}
           └── pocl-test   ${POCL_TEST}
-    └── banana-pi-f3-root
+    └── banana-pi-f3-root (target device root file system)
 ```
