@@ -8,5 +8,7 @@ ${PRJ_BASE_DIR}
           ├── build_20.x_cross.riscv_RelWithDebInfo
           ├── build_20.x_riscv_RelWithDebInfo
           └── llvm-project  ${LLVM_SRC}
-    └── pocl-riscv  ${POCL_SRC}
+    └── pocl
+          ├── pocl-riscv  ${POCL_SRC}
+          └── pocl-test   ${POCL_TEST}
 ```
