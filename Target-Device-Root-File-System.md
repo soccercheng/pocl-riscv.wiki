@@ -1,11 +1,14 @@
-Please follow the instruction in the following sections to parepare and install target device rootfs for x-build POCL on X86-64 host.
+Please follow the instruction in the following sections to parepare and install target device rootfs for x-build POCL on X86-64 host. The current target device for verification is banana-pi-f3 with Bianbu 2.1 (Codename: noble).
 
 ## Prepare rootfs on target device
-sdfhsf
+
+The following packages must be installed on target device before you can deploy target device rootfs on development machine for cross build. 
+
 ```
 $ sudo apt install build-essential
-$ sudo apt install zlib1g-dev libtinfo-dev libncurses-dev libhwloc-dev
-$ sudo apt-get install libopencv-core-dev ocl-icd-dev ocl-icd-opencl-dev
+$ sudo apt install zlib1g zlib1g-dev libtinfo-dev libncurses-dev libhwloc-dev
+$ sudo apt install clinfo dialog libxml2-dev 
+$ sudo apt-get install libopencv-core-dev ocl-icd-libopencl1 ocl-icd-dev ocl-icd-opencl-dev
 $ sudo apt install libopencv_dnn libblas
 ```
 
