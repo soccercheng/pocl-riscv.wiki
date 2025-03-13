@@ -46,6 +46,9 @@ $ cmake -S .. -B . -G "Unix Makefiles"                   \
     -DCMAKE_BUILD_TYPE=Debug          \
     -DCMAKE_INSTALL_PREFIX=${HOME}/local/pocl-riscv
 
+# Build
+$ make -j $(nproc)
+
 # install (to ${HOME}/local/pocl-riscv)
 $ make install
 ```
