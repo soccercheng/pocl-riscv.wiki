@@ -5,11 +5,20 @@ Please follow the instruction in the following sections to parepare and install 
 The following packages must be installed on target device before you can deploy target device rootfs on development machine for cross build. 
 
 ```
+# Install required packages
 $ sudo apt install build-essential
 $ sudo apt install zlib1g zlib1g-dev libtinfo-dev libncurses-dev libhwloc-dev
 $ sudo apt install clinfo dialog libxml2-dev 
 $ sudo apt-get install libopencv-core-dev ocl-icd-libopencl1 ocl-icd-dev ocl-icd-opencl-dev
 $ sudo apt install libopencv_dnn libblas
+
+# Install the native LLVm compiler under /usr/local
+$ cd /usr/local
+$ tar -xvf <Build-LLVM-Native-Compiler-for-Risc>.tar
+
+# TAR roofs
+$ cd /
+$ tar ~/banana-pi-f3-root.tar /usr/include /usr/lib /usr/local
 ```
 
 ## Install rootfs on X86-64 host
