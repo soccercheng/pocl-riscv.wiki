@@ -1,4 +1,4 @@
-
+You x-build pocl for your target device by following the instructions below.
 
 ```
 # change directory to ${PRJ_BASE_DIR}
