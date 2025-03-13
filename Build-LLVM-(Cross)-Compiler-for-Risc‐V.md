@@ -103,6 +103,21 @@ $ cmake -S ${LLVM_SRC}/llvm -B . -G "Ninja"           \
     -DLLVM_DEFAULT_TARGET_TRIPLE=riscv64-unknown-linux-gnu   \
     \
     -DCMAKE_INSTALL_PREFIX=${INSTALL_PREFIX}
+
+# Build 
+#     For unknown reason, in debug build, USE_SPLIT_DWARF could NOT be turned on
+#     please use ninja -j <smaller-number> in case RAM/SWAP shortage
+# sudo mkdir ${INSTALL_PREFIX}
+$ ninja -j $(nproc)
+$ ninja install
+
+##
+# Very Important ........
+#
+$ sudo mv /usr/local/llvm_${LLVM_VERSION}_riscv_${BUILD_TYPE}/bin/llvm-config \
+      /usr/local/llvm_${LLVM_VERSION}_riscv_${BUILD_TYPE}/bin/llvm-config.orig
+$ sudo cp -a /usr/local/llvm_${LLVM_VERSION}_cross.riscv_${BUILD_TYPE}/bin/llvm-config \
+      /usr/local/llvm_${LLVM_VERSION}_riscv_${BUILD_TYPE}/bin/llvm-config
 ```
 
 ### riscv64.toolchain.cmake
