@@ -30,3 +30,17 @@ The current target device for verification is banana-pi-f3 with Bianbu 2.1 (Code
 * [Build LLVm native compiler for target device](https://github.com/soccercheng/pocl-riscv/wiki/Build-LLVM-(Cross)-Compiler-for-Risc%E2%80%90V#build-llvm-native-compiler-for-risc-v)
 * Install LLVM native compiler under /usr/local
 * [Install required software packages](https://github.com/soccercheng/pocl-riscv/wiki/Target-Device-Root-File-System#prepare-rootfs-on-target-device)
+
+## Target Device Directory Structure
+
+```
+/
+ ├── user/local
+      └── llvm_${LLVM_VERSION}_riscv_${BUILD_TYPE}
+ ├── ${HOME}
+      ├── local
+            └── pocl-riscv (pocl installation, x-built on build machine)
+      └── pocl
+            └── pocl-riscv  ${POCL_SRC}
+                   └── build.banana-pi-BPI-F3
+```
