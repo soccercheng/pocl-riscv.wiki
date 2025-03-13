@@ -7,6 +7,10 @@ $ cd ${PRJ_BASE_DIR}
 # Environment Setup
 $ source itri-tools/envsetup_pocl_build.sh
 
+# Retrieve pocl-riscv code base
+$ cd pocl
+$ git clone git@github.com:soccercheng/pocl-riscv.git
+
 $ cd pocl/pocl-riscv (${POCL_SRC})
 $ mkdir build.banana-pi-f3
 $ cd build.banana-pi-f3
