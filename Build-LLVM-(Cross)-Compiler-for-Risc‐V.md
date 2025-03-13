@@ -66,7 +66,9 @@ $ cmake -S ${LLVM_SRC} -B . -G "Ninja"        \
 $ ninja -j $(nproc)
 $ ninja install
 ```
+
 # Build LLVM Native Compiler for Risc-V
+
 ```
 $ cd build_${LLVM_VERSION}_riscv_RelWithDebInfo
 
@@ -102,7 +104,9 @@ $ cmake -S ${LLVM_SRC}/llvm -B . -G "Ninja"           \
     \
     -DCMAKE_INSTALL_PREFIX=${INSTALL_PREFIX}
 ```
+
 ### riscv64.toolchain.cmake
+
 ```
 #include(CMakeForceCompiler)
 
