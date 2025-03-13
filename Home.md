@@ -23,6 +23,7 @@ The current build machine for verification is X86-64 with Ubuntu 22.04/24.04, pl
 * Put [envsetup_pocl_build.sh](https://github.com/soccercheng/pocl-riscv/wiki/Environment-setup-for-cross-building-POCL-for-target-device#itri-toolsenvsetup_pocl_buildsh), [envsetup_pocl_run.sh](https://github.com/soccercheng/pocl-riscv/wiki/Environment-setup-for-cross-building-POCL-for-target-device#itri-toolsenvsetup_pocl_runsh) and [ToolchainRISCV.cmake](https://github.com/soccercheng/pocl-riscv/wiki/X%E2%80%90Build-Pocl-on-Build-Machine#itri-toolstoolchainriscvcmake) under ${PRJ_BASE_DIR}/itri-tools
 * [Build LLVM corss compiler](https://github.com/soccercheng/pocl-riscv/wiki/Build-LLVM-(Cross)-Compiler-for-Risc%E2%80%90V#build-llvm-cross-compiler-for-risc-v)
 * [Install target device rootfs](https://github.com/soccercheng/pocl-riscv/wiki/Target-Device-Root-File-System#install-rootfs-on-x86-64-host) under ${PRJ_BASE_DIR}/banana-pi-f3-root
+* [X‐Build Pocl on Build Machine](https://github.com/soccercheng/pocl-riscv/wiki/X%E2%80%90Build-Pocl-on-Build-Machine)
 
 # Target Device
 
