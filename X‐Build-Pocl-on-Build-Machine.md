@@ -7,6 +7,11 @@ $ cd ${PRJ_BASE_DIR}
 # Environment Setup
 $ source itri-tools/envsetup_pocl_build.sh
 
+$ cd pocl/pocl-riscv (${POCL_SRC})
+$ mkdir build.banana-pi-f3
+$ cd build.banana-pi-f3
+$ cp ../../itri-tools/ToolchainRISCV.cmake .
+
 #
 # the following ISA is for banana-pi-f3, you could find the right ISA of your target device by 'cat /proc/cpuinfo'
 #
@@ -38,8 +43,11 @@ $ cmake -S .. -B . -G "Unix Makefiles"                   \
     -DENABLE_POCL_BUILDING=ON         \
     -DINSTALL_OPENCL_HEADERS=ON       \
     \
-    -DCMAKE_BUILD_TYPE=Debug                             \
-    -DCMAKE_INSTALL_PREFIX=${HOME}local/pocl-riscv
+    -DCMAKE_BUILD_TYPE=Debug          \
+    -DCMAKE_INSTALL_PREFIX=${HOME}/local/pocl-riscv
+
+# install (to ${HOME}/local/pocl-riscv)
+$ make install
 ```
 
 ## itri-tools/ToolchainRISCV.cmake
