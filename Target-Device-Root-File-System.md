@@ -2,6 +2,13 @@ Please follow the instruction in the following sections to parepare and install 
 
 ## Prepare rootfs on target device
 sdfhsf
+```
+$ sudo apt install build-essential
+$ sudo apt install zlib1g-dev libtinfo-dev libncurses-dev libhwloc-dev
+$ sudo apt-get install libopencv-core-dev ocl-icd-dev ocl-icd-opencl-dev
+$ sudo apt install libopencv_dnn libblas
+```
+
 ## Install rootfs on X86-64 host
 
 ```
