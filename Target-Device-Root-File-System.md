@@ -26,8 +26,15 @@ $ tar ~/banana-pi-f3-root.tar /usr/include /usr/lib /usr/local
 ```
 $ cd ${PRJ_BASE_DIR}/banana-pi-f3-root
 
+# get LLV native compiler from build machine
 # Untar rootfs under banana-pi-f3-root
 $ tar -xvf ../banana-pi-f3-root.tar
+
+##
+# Optional
+#
+$ sudo mv /usr/local/llvm_${LLVM_VERSION}_riscv_${BUILD_TYPE}/bin/llvm-config.orig \
+      /usr/local/llvm_${LLVM_VERSION}_riscv_${BUILD_TYPE}/bin/llvm-config
 
 $ ln -s ./usr/lib ./lib
 
