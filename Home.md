@@ -15,6 +15,14 @@ ${PRJ_BASE_DIR}
     └── banana-pi-f3-root (target device root file system)
 ```
 
+# Build Machine
+
+The current build machine for verification is X86-64 with Ubuntu 22.04/24.04, please follow the instructions below to get it ready for x-building pocl.
+
+* Put [envsetup_pocl_build.sh](https://github.com/soccercheng/pocl-riscv/wiki/Environment-setup-for-cross-building-POCL-for-target-device#itri-toolsenvsetup_pocl_buildsh) and [envsetup_pocl_run.sh](https://github.com/soccercheng/pocl-riscv/wiki/Environment-setup-for-cross-building-POCL-for-target-device#itri-toolsenvsetup_pocl_runsh) under ${PRJ_BASE_DIR}/itri-tools
+* [Build LLVM corss compiler](https://github.com/soccercheng/pocl-riscv/wiki/Build-LLVM-(Cross)-Compiler-for-Risc%E2%80%90V#build-llvm-cross-compiler-for-risc-v)
+* [Install target device rootfs](https://github.com/soccercheng/pocl-riscv/wiki/Target-Device-Root-File-System#install-rootfs-on-x86-64-host)
+
 # Target Device
 
 The current target device for verification is banana-pi-f3 with Bianbu 2.1 (Codename: noble), please follow the instructions below to get it ready for running pocl.
