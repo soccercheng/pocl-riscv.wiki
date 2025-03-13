@@ -34,6 +34,8 @@ The current target device for verification is banana-pi-f3 with Bianbu 2.1 (Code
 
 ## Target Device Directory Structure
 
+The following table depicts the prefered directory structure on target device, for easier management, you can NFS mount ${HOME}/<DEVICE_PRJ_BASE_DIR> of target device to ${PRJ_BASE_DIR} of build machine.
+
 ```
 /
  ├── user/local
@@ -41,7 +43,12 @@ The current target device for verification is banana-pi-f3 with Bianbu 2.1 (Code
  ├── ${HOME}
       ├── local
             └── pocl-riscv (pocl installation, x-built on build machine)
-      └── pocl
-            └── pocl-riscv  ${POCL_SRC}
-                   └── build.banana-pi-BPI-F3
+      └── <DEVICE_PRJ_BASE_DIR>   (NFS mount to ${PRJ_BASE_DIR} of build machine)
+            ├── itri-tools  ${TOOLS_BASE_DIR}
+                  ├── envsetup_pocl_build.sh
+                  ├── envsetup_pocl_run.sh
+                  └── ToolchainRISCV.cmake
+            └── pocl
+                  ├── pocl-riscv  ${POCL_SRC}
+                  └── pocl-test   ${POCL_TEST}
 ```
