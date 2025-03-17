@@ -80,13 +80,25 @@ $ make -j $(nproc) conformance
 
 ```
 
-# Running Test
+# Running Test on Target Device
+
+You can run conformance test cases on target device by following the instruction below.
 
 ```
+# change directory to ${HOME}/<DEVICE_PRJ_BASE_DIR>
+$ cd ${HOME}/<DEVICE_PRJ_BASE_DIR>
+
+# Environment Setup
+$ source itri-tools/envsetup_pocl_run.sh
+
+# Clear cache if necessay
+$ rm -r -f ${HOME}/.cache/pocl/kcache
+
 #
 # test, log can be found: build.conformance/examples/conformance/Testing/Temporary/LastTest.log.tmp 
 #
 $ cd ${POCL_SRC}/build.conformance/examples/conformance
+$ cd ${HOME}/<DEVICE_PRJ_BASE_DIR>/pocl/pocl-riscv/build.conformance
 
 # fastest, takes approx 10-30 minutes on current (desktop) hardware
 #     use ctest -j <jobs>, --parallel <jobs>
