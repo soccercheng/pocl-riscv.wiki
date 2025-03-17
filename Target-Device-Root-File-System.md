@@ -9,7 +9,8 @@ The following packages must be installed on target device before you can deploy 
 $ sudo apt install build-essential
 $ sudo apt install zlib1g zlib1g-dev libtinfo-dev libncurses-dev libhwloc-dev
 $ sudo apt install clinfo dialog libxml2-dev 
-$ sudo apt-get install libopencv-core-dev ocl-icd-libopencl1 ocl-icd-dev ocl-icd-opencl-dev
+$ sudo apt-get install ocl-icd-libopencl1 ocl-icd-dev ocl-icd-opencl-dev opencl-headers
+$ sudo apt-get install libopencv-core-dev
 $ sudo apt install libopencv_dnn libblas
 
 # Install the native LLVm compiler under /usr/local
