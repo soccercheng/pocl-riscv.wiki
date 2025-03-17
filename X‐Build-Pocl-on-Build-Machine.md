@@ -117,9 +117,14 @@ SET(CMAKE_FIND_ROOT_PATH $ENV{TOP_DIR}/banana-pi-f3-root)
 # where to find libraries in target environment
 SET(CMAKE_LIBRARY_PATH $ENV{TOP_DIR}/banana-pi-f3-root/lib)
 
+set(ENV{PKG_CONFIG_DIR} "")
+set(ENV{PKG_CONFIG_LIBDIR} "${CMAKE_SYSROOT}/usr/lib/pkgconfig:${CMAKE_SYSROOT}/usr/share/pkgconfig:${CMAKE_SYSROOT}/usr/lib/riscv64-linux-gnu/pkgconfig")
+set(ENV{PKG_CONFIG_SYSROOT_DIR} ${CMAKE_SYSROOT})
+
 # search for programs in the build host directories
 SET(CMAKE_FIND_ROOT_PATH_MODE_PROGRAM NEVER)
 # for libraries and headers in the target directories
+set(CMAKE_FIND_ROOT_PATH_MODE_PACKAGE ONLY)
 SET(CMAKE_FIND_ROOT_PATH_MODE_LIBRARY ONLY)
 SET(CMAKE_FIND_ROOT_PATH_MODE_INCLUDE ONLY)
 #SET(CMAKE_FIND_ROOT_PATH_MODE_LIBRARY BOTH)
