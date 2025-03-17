@@ -19,7 +19,7 @@ $ tar -xvf <Build-LLVM-Native-Compiler-for-Risc>.tar
 
 # TAR roofs
 $ cd /
-$ tar ~/banana-pi-f3-root.tar /usr/include /usr/lib /usr/local
+$ tar ~/banana-pi-f3-root.tar /usr/include /usr/lib /usr/share /usr/local
 ```
 
 ## Install rootfs on X86-64 host
