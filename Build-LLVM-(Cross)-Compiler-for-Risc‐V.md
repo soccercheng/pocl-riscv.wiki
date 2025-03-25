@@ -39,7 +39,7 @@ export ENABLE_PROJECTS="clang;lld;clang-tools-extra;polly;mlir"
 unset ENABLE_RUNTIMES
 export INSTALL_PREFIX=/usr/local/llvm_${LLVM_VERSION}_cross.riscv_${BUILD_TYPE}
 
-$ cmake -S ${LLVM_SRC} -B . -G "Ninja"        \
+$ cmake -S ${LLVM_SRC}/llvm -B . -G "Ninja"        \
     -DCMAKE_C_COMPILER=clang                  \
     -DCMAKE_CXX_COMPILER=clang++              \
     -DCLANG_DEFAULT_LINKER=lld                \
