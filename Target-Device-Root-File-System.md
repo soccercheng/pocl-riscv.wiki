@@ -12,6 +12,7 @@ $ sudo apt install clinfo dialog libxml2-dev
 $ sudo apt-get install ocl-icd-libopencl1 ocl-icd-dev ocl-icd-opencl-dev opencl-headers
 $ sudo apt-get install libopencv-core-dev
 $ sudo apt install libopencv_dnn-dev libblas-dev
+$ sudo apt-get install libzstd-dev
 
 # Install the native LLVm compiler under /usr/local
 $ cd /usr/local
