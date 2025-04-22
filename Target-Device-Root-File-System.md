@@ -11,7 +11,7 @@ $ sudo apt install zlib1g zlib1g-dev libtinfo-dev libncurses-dev libhwloc-dev
 $ sudo apt install clinfo dialog libxml2-dev 
 $ sudo apt-get install ocl-icd-libopencl1 ocl-icd-dev ocl-icd-opencl-dev opencl-headers
 $ sudo apt-get install libopencv-core-dev
-$ sudo apt install libopencv_dnn libblas
+$ sudo apt install libopencv_dnn-dev libblas-dev
 
 # Install the native LLVm compiler under /usr/local
 $ cd /usr/local
@@ -19,7 +19,7 @@ $ tar -xvf <Build-LLVM-Native-Compiler-for-Risc>.tar
 
 # TAR roofs
 $ cd /
-$ tar ~/banana-pi-f3-root.tar /usr/include /usr/lib /usr/share /usr/local
+$ tar -cvf ~/banana-pi-f3-root.tar /usr/include /usr/lib /usr/share /usr/local
 ```
 
 ## Install rootfs on X86-64 host
